@@ -4,8 +4,146 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Anasayfa</title>
+    <!-- CSS - Start -->
+    <title>Vacit ÖZDEMİR - Full Stack Developer</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!-- CSS - End -->
 </head>
 <body>
-    
+<!-- ============================================================================================================================ -->
+    <!-- Header - Start -->
+    <header>
+        <!-- Navbar - Start -->
+        <nav>
+            <a href="#hero" class="logo">AS</a>
+            <ul class="nav-links">
+                <li><a href="#about">Hakkımda</a></li>
+                <li><a href="#skills">Yetenekler</a></li>
+                <li><a href="#projects">Projeler</a></li>
+                <li><a href="#contact">İletişim</a></li>
+            </ul>
+            <!-- ---------------------------------------------------------------------------------------------------------------- -->
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </nav>
+        <!-- Navbar - End -->
+    </header>
+    <!-- Header - End -->
+    <!-- ======================================================================================================================== -->
+    <!-- Main - Start -->
+    <main>
+        <section id="hero" class="hero">
+            <div class="hero-text">
+                <h1>Vacit ÖZDEMİR</h1>
+                <p class="subtitle">Full Stack Developer</p>
+                <p class="description">Modern ve Ölçeklenebilir web uygulamaları geliştirme konusunda tutkulu, sonuç odaklı bir yazılım geliştiricisiyim.</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">Projelerimi Gör</a>
+                    <a href="CV.pdf" target="_blank" class="btn btn-secondary">CV'mi İndir</a>
+                </div>
+                <div class="social-icons">
+                    <a href="https://github.com/vacitozdemir-beep" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/vacitzdmr/" target="_blank"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+        </section>
+        <!-- -------------------------------------------------------------------------------------------------------------------- -->
+        <section id="about" class="about">
+            <h2>Hakkımda</h2>
+            <div class="about-content">
+                <img src="https://placehold.co/250" alt="Profesyonel Fotoğraf" class="profile-pic">
+                <p>Merhaba! Ben Vacit ÖZDEMİR. Teknolojiye ve problem çözmeye olan merakım beni yazılım dünyasına çekti. Eskişehir Osmangazi Üniversitesi'nden mezun olduktan sonra, kendimi hem frontend hemde backend alanlarında geliştirdim. React ve Node.js gibi modern teknolojilerle çalışmaktan büyük keyif alıyorum. Amacım, kullanıcı dostu ve performansı yüksek dijital deneyimler yaratmaktır. Sürekli öğrenmeyi ve yeni teknolojileri takip etmeyi bir yaşam tarzı olarak benimsedim.</p>
+            </div>
+        </section>
+        <!-- -------------------------------------------------------------------------------------------------------------------- -->
+        <section id="skills" class="skills">
+            <h2></h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <i class="fas fa-code"></i>
+                    <h3>Frontend</h3>
+                    <p>React, Next.js, Vue, JavaScript (ES6+), TypeScript, HTML5, CSS3, Sass, TailwindCSS</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-server"></i>
+                    <h3>Backend</h3>
+                    <p>Node.js, Express.js, Python, C#, Django, RESTful API, GraphQL</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-database"></i>
+                    <h3>Veritabanları</h3>
+                    <p>PortgreSQL, MongoDB, MySQL, Redis</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-tools"></i>
+                    <h3>Araçlar & DevOps</h3>
+                    <p>Git, Docker, Jenkins, AWS, Vercel, Figma, Vs.Code</p>
+                </div>
+            </div>
+        </section>
+        <!-- -------------------------------------------------------------------------------------------------------------------- -->
+        <section id="projects" class="projects">
+            <h2>Projelerim</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <img src="https://placehold.co/400x250" alt="Proje-1 Ekran Görüntüsü">
+                    <div class="project-info">
+                        <h3>Proje Adı 1 (Projelerden birisini seç yarın)</h3>
+                        <p>Projenin Özeti (Örnek; Bu Proje, Kullanıcıların X yapmasını sağlayan bir web uygulamasıdır)</p>
+                        <div class="project-tags">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>PostgreSQL (Bunlar Örnek; Projelerde Kullanılan yazılımlar)</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" target="_blank" class="btn btn-sm">Canlı Demo</a>
+                            <a href="#" target="_blank" class="btn btn-sm-secondary">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- ------------------------------------------------------------------------------------------------------------ -->
+                <div class="project-card">
+                    <img src="https://placehold.co/400x250" alt="Proje-2 Ekran Görüntüsü">
+                    <div class="project-info">
+                        <h3>Proje Adı 2 (Projelerden birisini seç yarın)</h3>
+                        <p>Projenin Özeti (Örnek; Bu Proje, Kullanıcıların X yapmasını sağlayan bir web uygulamasıdır)</p>
+                        <div class="project-tags">
+                            <span>Next.js</span>
+                            <span>TypeScript</span>
+                            <span>MongoDB (Bunlar Örnek; Projelerde Kullanılan yazılımlar)</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" target="_blank" class="btn btn-sm">Canlı Demo</a>
+                            <a href="#" target="_blank" class="btn btn-sm-secondary">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- ------------------------------------------------------------------------------------------------------------ -->
+            </div>
+        </section>
+        <!-- -------------------------------------------------------------------------------------------------------------------- -->
+        <section id="contact" class="contact">
+            <h2>İletişime Geçin</h2>
+            <p>Bir proje fikriniz var mı? Birlikte çalışabiliriz!</p>
+            <a href="mailto:vacitozdemir@gmail.com" class="btn btn-primary">Bana Mail Gönderin</a>
+        </section>
+        <!-- -------------------------------------------------------------------------------------------------------------------- -->
+    </main>
+    <!-- Main - End -->
+    <!-- ======================================================================================================================== -->
+    <!-- Footer - Start -->
+    <footer>
+        <p>&copy; 2025 Vacit ÖZDEMİR. Tüm haklar saklıdır.</p>
+    </footer>
+    <!-- Footer - End -->
+<!-- ============================================================================================================================ -->
+    <!-- JavaScript - Start -->
+    <script src="./js/script.js"></script>
+    <!-- JavaScript - End -->
 </body>
 </html>
