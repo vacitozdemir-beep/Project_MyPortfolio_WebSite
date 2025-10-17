@@ -17,7 +17,7 @@
     <header>
         <!-- Navbar - Start -->
         <nav>
-            <a href="#hero" class="logo">AS</a>
+            <a href="#hero" class="logo"><img src="./img/cv.png" alt="Prof-logo"></a>
             <ul class="nav-links">
                 <li><a href="#about">Hakkımda</a></li>
                 <li><a href="#skills">Yetenekler</a></li>
@@ -44,7 +44,7 @@
                 <p class="description">Modern ve Ölçeklenebilir web uygulamaları geliştirme konusunda tutkulu, sonuç odaklı bir yazılım geliştiricisiyim.</p>
                 <div class="hero-buttons">
                     <a href="#projects" class="btn btn-primary">Projelerimi Gör</a>
-                    <a href="CV.pdf" target="_blank" class="btn btn-secondary">CV'mi İndir</a>
+                    <a href="./cv/Vacit_Yazılım_CV_tr.pdf" target="_blank" class="btn btn-secondary">CV'mi İndir</a>
                 </div>
                 <div class="social-icons">
                     <a href="https://github.com/vacitozdemir-beep" target="_blank"><i class="fab fa-github"></i></a>
@@ -56,8 +56,15 @@
         <section id="about" class="about">
             <h2>Hakkımda</h2>
             <div class="about-content">
-                <img src="https://placehold.co/250" alt="Profesyonel Fotoğraf" class="profile-pic">
-                <p>Merhaba! Ben Vacit ÖZDEMİR. Teknolojiye ve problem çözmeye olan merakım beni yazılım dünyasına çekti. Eskişehir Osmangazi Üniversitesi'nden mezun olduktan sonra, kendimi hem frontend hemde backend alanlarında geliştirdim. React ve Node.js gibi modern teknolojilerle çalışmaktan büyük keyif alıyorum. Amacım, kullanıcı dostu ve performansı yüksek dijital deneyimler yaratmaktır. Sürekli öğrenmeyi ve yeni teknolojileri takip etmeyi bir yaşam tarzı olarak benimsedim.</p>
+                <img src="./img/profile.jpg" alt="Profesyonel Fotoğraf" class="profile-pic">
+                <p>Merhaba! <br> Ben Vacit ÖZDEMİR.<br><br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Lise yıllarında teknik servis tecrübesiyle başlayan teknoloji tutkumu, <b>Bilgisayar Programcılığı</b> ve ardından <b>Matematik ve Bilgisayar Bilimleri</b> lisansıyla akademik olarak
+                ileriye taşıdım. <b>Yazılım geliştirme</b>, <b>veritabanı yönetimi</b> ve <b>masaüstü uygulama</b> alanlarını
+                kapsayan ilk profesyonel deneyimlerimin ardından, <b>Matematik ve Bilişim Teknolojileri
+                Öğretmenliği</b> yaparak analitik düşünme ve karmaşık konuları anlaşılır kılma yeteneğimi
+                pekiştirdim. Güncel teknolojilerle hayata geçirdiğim kişisel projelerle pratik becerilerimi
+                sürekli güncel tutarak, bu çok yönlü birikimi <b>Full-Stack Developer</b> olarak değer katmak
+                için kullanmayı hedefliyorum.
+                </p>
             </div>
         </section>
         <!-- -------------------------------------------------------------------------------------------------------------------- -->
@@ -91,35 +98,63 @@
             <h2>Projelerim</h2>
             <div class="projects-grid">
                 <div class="project-card">
-                    <img src="https://placehold.co/400x250" alt="Proje-1 Ekran Görüntüsü">
+                    <img src="./img/Proje1.png" alt="Proje-1 Ekran Görüntüsü">
                     <div class="project-info">
-                        <h3>Proje Adı 1 (Projelerden birisini seç yarın)</h3>
-                        <p>Projenin Özeti (Örnek; Bu Proje, Kullanıcıların X yapmasını sağlayan bir web uygulamasıdır)</p>
+                        <h3>AI Destekli Borsa Analizi ve El Takibi Uygulaması (TÜBİTAK Projesi)</h3>
+                        <p>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bilişim Teknolojileri Öğretmeni olarak görev yaptığım kurumda öğrencilere liderlik ederek geliştirdiğim bu TÜBİTAK projesi, bilgisayar kamerasını kullanarak el hareketlerini algılayan ve bu hareketlerle bilgisayarı kontrol etmeyi sağlayan bir uygulamadır. Uygulama, aynı zamanda anlık borsa verilerini çekerek analiz sunma yeteneğine sahiptir. <br><br>
+
+                            <b>Sorumluluklarım:</b><br>
+
+                            &bull;&nbsp;<b>Gerçek Zamanlı El Takibi:</b>&nbsp; Mediapipe kütüphanesini kullanarak, 21 farklı eklem noktasını tespit eden gerçek zamanlı el ve parmak takibi algoritması geliştirdim. <br>
+
+                            &bull;&nbsp;<b>İnteraktif Arayüz:</b>&nbsp; OpenCV ile kamera görüntüsü üzerinde, el hareketleriyle kontrol edilebilen interaktif bir buton tabanlı arayüz (UI) tasarladım. Belirli bir süre bir buton üzerinde durulduğunda ilgili fonksiyon tetiklenmektedir. <br>
+
+                            &bull;&nbsp;<b>Web Scraping ve Veri Analizi:</b>&nbsp; Selenium ve Webdriver-Manager kullanarak, finans web sitelerinden anlık hisse senedi verilerini (fiyat, değişim, hacim) çeken ve bu verileri metin dosyasına kaydeden bir modül entegre ettim. <br>
+
+                            &bull;&nbsp;<b>Sistem Otomasyonu ve Kontrol:</b>&nbsp; Pynput ve PyAutoGUI kütüphaneleriyle; sistem sesini artırıp azaltma, önceden tanımlanmış bir e-posta taslağını otomatik doldurma, ekran görüntüsü alma ve sık kullanılan uygulamaları (VS Code, Spotify) başlatma gibi çok yönlü sistem otomasyonu özellikleri ekledim. <br>
+
+                            &bull;&nbsp;<b>Proje Liderliği ve Mentorluk:</b>&nbsp; Projenin konsept aşamasından geliştirme ve sunumuna kadar tüm süreçlerini yönettim ve projede yer alan öğrencilere teknik mentorluk sağladım. <br>
+                        </p>
                         <div class="project-tags">
-                            <span>React</span>
-                            <span>Node.js</span>
-                            <span>PostgreSQL (Bunlar Örnek; Projelerde Kullanılan yazılımlar)</span>
+                            <span>Python</span>
+                            <span>MediaPipe</span>
+                            <span>OpenCV</span>
+                            <span>Selenium</span>
+                            <span>PyAutoGUI</span>
+                            <span>Pynput</span>
+                            <span>NumPy</span>
                         </div>
                         <div class="project-links">
                             <a href="#" target="_blank" class="btn btn-sm">Canlı Demo</a>
-                            <a href="#" target="_blank" class="btn btn-sm-secondary">GitHub</a>
+                            <a href="https://github.com/vacitozdemir-beep/AI-Powered-Stock-Market-Technical-Analysis-Hand-Tracking-Application.-" target="_blank" class="btn btn-sm-secondary">GitHub</a>
                         </div>
                     </div>
                 </div>
                 <!-- ------------------------------------------------------------------------------------------------------------ -->
                 <div class="project-card">
-                    <img src="https://placehold.co/400x250" alt="Proje-2 Ekran Görüntüsü">
+                    <img src="./img/Proje2.PNG" alt="Proje-2 Ekran Görüntüsü">
                     <div class="project-info">
-                        <h3>Proje Adı 2 (Projelerden birisini seç yarın)</h3>
-                        <p>Projenin Özeti (Örnek; Bu Proje, Kullanıcıların X yapmasını sağlayan bir web uygulamasıdır)</p>
+                        <h3>Bilim ve Sanat - Üst Düzey Podcast Web Sitesi</h3>
+                        <p>
+                        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tamamen duyarlı ve saf HTML ve CSS kullanılarak oluşturulmuş , modern ve koyu temalı bir web sitesi şablonu . Bu site, podcast bölümlerini tanıtmak, dinleyicileri çeşitli yayın platformlarına yönlendirmek ve güçlü bir marka imajı oluşturmak için tasarlanmıştır. Koyu Tema (Koyu Mod): Odaklanmış bir dinleme deneyimi için şık ve premium görünümlü koyu arayüz. <br><br>
+                        <b>Tamamen Duyarlı:</b>&nbsp; Tüm cihazlarda (masaüstü, tablet, mobil) mükemmel görüntüleme ve kullanıcı deneyimi. Flexbox ve CSS Grid ile oluşturuldu. <br><br>
+                        <b>Kapsamlı Sayfa Yapısı:</b> <br>
+                        &starf;&nbsp;index.html(Ana Sayfa - Öne Çıkan Bölüm) <br>
+                        &starf;&nbsp;episodes.html(Tam Bölüm Listesi ve Filtreleme) <br>
+                        &starf;&nbsp;about.html(Hakkımızda ve Ekip Tanıtımı) <br>
+                        &starf;&nbsp;contact.html(İletişim Formu) <br>
+                        &starf;&nbsp;subscribe.html(Özel Abonelik Sayfası) <br><br>
+                        <b>Etkileşimli Navigasyon:</b>&nbsp; CSS geçişleri ve üzerine gelindiğinde hafif Neon/Parıltı efekti içeren modern navigasyon çubuğu. <br>
+                        <b>Platform Odaklı Abonelik:</b>&nbsp; Spotify, Apple Podcasts, YouTube vb. platformlar için özel renklere sahip kartlar kullanılarak kolay dinleyici yönlendirmesi.
+                        </p>
                         <div class="project-tags">
-                            <span>Next.js</span>
-                            <span>TypeScript</span>
-                            <span>MongoDB (Bunlar Örnek; Projelerde Kullanılan yazılımlar)</span>
+                            <span>HTML5</span>
+                            <span>CSS3</span>
                         </div>
                         <div class="project-links">
                             <a href="#" target="_blank" class="btn btn-sm">Canlı Demo</a>
-                            <a href="#" target="_blank" class="btn btn-sm-secondary">GitHub</a>
+                            <a href="https://github.com/vacitozdemir-beep/Project_Podcast" target="_blank" class="btn btn-sm-secondary">GitHub</a>
                         </div>
                     </div>
                 </div>
